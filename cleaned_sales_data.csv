@@ -1,0 +1,16 @@
+Order_ID,Customer_Name,City,Product,Sales,Quantity
+1001,Rahul,Lucknow,Laptop,50000.0,1.0
+1002,Amit,Delhi,Mouse,800.0,2.0
+1003,Neha,Lucknow,Keyboard,1500.0,1.0
+1004,Rohit,Kanpur,Monitor,12000.0,1.0
+1005,Unknown,Lucknow,Mouse,800.0,2.0
+1006,Priya,Delhi,Laptop,55000.0,1.0
+1007,Aman,Kanpur,Keyboard,1500.0,2.0
+1008,Neha,Lucknow,Keyboard,1500.0,1.0
+1009,Ravi,Lucknow,Mouse,900.0,2.0
+1010,Sneha,Delhi,Laptop,52000.0,1.0
+1011,Rahul,Lucknow,Monitor,12500.0,1.0
+1012,Unknown,Kanpur,Mouse,850.0,3.0
+1013,Pooja,Delhi,Laptop,1500.0,1.0
+1014,Amit,Kanpur,Keyboard,1600.0,1.0
+1015,Neha,Lucknow,Laptop,50000.0,1.0
